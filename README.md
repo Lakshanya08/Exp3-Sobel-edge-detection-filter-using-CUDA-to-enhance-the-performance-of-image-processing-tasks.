@@ -244,19 +244,7 @@ plt.show()
 
 
 ## RESULT:
-Thus the program has been executed by using CUDA to ________________.
+Thus, the program was executed using CUDA to implement the Sobel edge detection filter on a GPU, converting a colour image into grayscale and detecting edges through parallel computation of horizontal and vertical gradients. The CUDA implementation demonstrated the application of GPU parallel processing in image processing tasks.
 
-Questions:
 
-What challenges did you face while implementing the Sobel filter for color images?
-How did changing the block size influence the performance of your CUDA implementation?
-What were the differences in output between the CUDA and CPU implementations? Discuss any discrepancies.
-Suggest potential optimizations for improving the performance of the Sobel filter.
-
-Deliverables:
-
-Modified CUDA code with comments explaining your changes.
-A report summarizing your findings, including graphs of execution times and a comparison of outputs.
-Answers to the questions posed in the experiment.
-Tools Required:
 
