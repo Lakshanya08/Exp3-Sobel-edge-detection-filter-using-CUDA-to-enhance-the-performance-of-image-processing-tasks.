@@ -59,6 +59,7 @@ else:
 import os
 print("Current Working Directory:", os.getcwd())
 ```
+```
 from google.colab import files
 uploaded = files.upload()
 ```
@@ -214,7 +215,7 @@ int main() {
 !pkg-config --modversion opencv4
 ```
 ```
-!nvcc -o sobelEdgeDetectionFilter sobelEdgeDetectionFilter.cu `pkg-config --cflags --libs opencv4`
+!nvcc -o sobelEdgeDetectionFilter sobelEdgeDetectionFilter.cu `pkg-config --cflags --libs opencv4
 ```
 ```
 !./sobelEdgeDetectionFilter
@@ -234,8 +235,13 @@ plt.axis('off')  # Hide the axes
 plt.show()
 ```
 
+## INPUT:
+
+<img width="408" height="728" alt="Images" src="https://github.com/user-attachments/assets/6ba81a09-0704-44c8-a7b7-f2e38fbae5d7" />
+
 ## OUTPUT:
-SHOW YOUR OUTPUT HERE
+<img width="371" height="570" alt="image" src="https://github.com/user-attachments/assets/029a0bd9-1ecf-45f0-abe9-6683132ecf23" />
+
 
 ## RESULT:
 Thus the program has been executed by using CUDA to ________________.
